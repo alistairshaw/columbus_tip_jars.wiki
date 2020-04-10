@@ -15,4 +15,4 @@ We are using Rubocop for linting our ruby code as well as RSpec for writing our 
 
 Here is an initial snapshot of what the data model might look like for the MVP:
 
-![image](https://user-images.githubusercontent.com/20227290/78967306-173ecf80-7ad0-11ea-81ae-c5d90d7e29ef.png)
+![image](https://user-images.githubusercontent.com/20227290/79002675-f487d780-7b1e-11ea-8b50-d63f8ac8fbca.png)
